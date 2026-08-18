@@ -1,0 +1,26 @@
+body {
+    background-color: #f2f2f2;
+    color: #333333;
+}
+
+h1 {
+    color: #8b4513;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p {
+    color: #666666;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    
+}
+
+.box {
+    width: 400px;
+    background-color: white;
+    
+    border: none;
+}
